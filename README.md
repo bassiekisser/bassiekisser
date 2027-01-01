@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="736" height="414" alt="ճαssíҽ թօsԵ 6!" src="https://github.com/user-attachments/assets/346b1d39-8a28-4018-a226-bb5dfc5c9325" />
+<img width="402" height="402" alt="cee16e37ac7dddf45bdaf04e02f3ec1a" src="https://github.com/user-attachments/assets/1c60521e-238f-40d0-aac0-f1719571485a" />
 
 <!--
 **bassiekisser/bassiekisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
